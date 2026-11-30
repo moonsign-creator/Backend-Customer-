@@ -1,4 +1,4 @@
-// NamyaAstro customer backend data model.
+// Moon Sign Astro customer backend data model.
 // Money is stored in whole rupees (Int), matching the app's prices.
 
 generator client {
