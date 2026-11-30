@@ -1,0 +1,6 @@
+# Caddy gets and renews a free Let's Encrypt certificate for API_DOMAIN automatically.
+# WebSockets (Socket.IO /rt) are proxied without extra settings.
+{$API_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy api:3000
+}
