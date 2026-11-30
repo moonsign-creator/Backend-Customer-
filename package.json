@@ -1,7 +1,7 @@
 {
   "name": "namya-astro-backend-customer",
   "version": "0.1.0",
-  "description": "NamyaAstro customer backend: REST API + real-time sessions (NestJS, PostgreSQL, Redis, Socket.IO)",
+  "description": "Moon Sign Astro customer backend: REST API + real-time sessions (NestJS, PostgreSQL, Redis, Socket.IO)",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {

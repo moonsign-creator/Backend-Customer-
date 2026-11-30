@@ -23,7 +23,7 @@ async function bootstrap() {
   app.useWebSocketAdapter(io);
 
   const doc = new DocumentBuilder()
-    .setTitle('NamyaAstro Customer API')
+    .setTitle('Moon Sign Astro Customer API')
     .setDescription('REST API for the customer app. Real-time events: Socket.IO namespace /rt (see README).')
     .setVersion('0.1.0')
     .addBearerAuth()

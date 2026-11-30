@@ -1,6 +1,6 @@
-# NamyaAstro – Customer Backend
+# Moon Sign Astro – Customer Backend
 
-API and real-time server for the NamyaAstro customer app (Expo / React Native).
+API and real-time server for the Moon Sign Astro customer app (Expo / React Native).
 Covers the customer journey from *Use Case Document V2* (UC-01 to UC-10): phone OTP login, family profiles, wallet with Razorpay top-ups, slot booking, live chat/voice consultations with server-side timer and slab billing, live tarot with a waiting room, reports, history, support and notifications, in English and Hindi.
 
 **Stack:** Node.js 22 · NestJS 11 (TypeScript) · PostgreSQL 16 (Prisma ORM) · Redis 7 · Socket.IO (Redis adapter) · Razorpay · Agora (voice) · MSG91 (OTP SMS) · Firebase Cloud Messaging (push)

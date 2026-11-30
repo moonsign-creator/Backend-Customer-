@@ -1,4 +1,4 @@
-# Hosting NamyaAstro for free
+# Hosting Moon Sign Astro for free
 
 Target: about 100 live consultations at once, at zero cost.
 
