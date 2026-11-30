@@ -64,6 +64,8 @@ All settings are environment variables (see `.env.example`).
 | `TRUST_PROXY` | Number of proxies in front (so rate limits see the real IP) |
 
 ### Going live checklist
+For free hosting (Oracle Cloud Always Free VM + Cloudflare Pages) with step-by-step commands, see [DEPLOY.md](DEPLOY.md).
+
 1. Postgres and Redis managed instances (e.g. AWS RDS + ElastiCache, or any provider in the Mumbai region).
 2. Set real JWT secrets, `NODE_ENV=production` (this also turns off the `/v1/dev/*` helpers).
 3. MSG91: create an OTP flow template with an `otp` variable; set `OTP_PROVIDER=msg91`.

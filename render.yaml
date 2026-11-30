@@ -1,0 +1,37 @@
+# Render Blueprint (alternative, quick-start host). Free web services sleep after
+# 15 minutes idle and take about a minute to wake, so this suits demos and testing,
+# not 100 live sessions. See DEPLOY.md, "Option B".
+services:
+  - type: web
+    name: namya-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATABASE_URL     # paste the Neon connection string
+        sync: false
+      - key: REDIS_URL
+        fromService: { type: keyvalue, name: namya-redis, property: connectionString }
+      - key: JWT_ACCESS_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: OTP_PROVIDER
+        value: console
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+
+  - type: keyvalue
+    name: namya-redis
+    plan: free
+    region: singapore
+    maxmemoryPolicy: noeviction
+    ipAllowList: []           # reachable only from Render services
